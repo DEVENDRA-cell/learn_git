@@ -20,3 +20,8 @@ untracked , modified , staged(file ready to be commited) , unmodified.
 git add . (/ filename)
 git commit -m " message "
 
+but it ll not be reflected in github, for that we have to push it.
+
+git push origin main
+
+
