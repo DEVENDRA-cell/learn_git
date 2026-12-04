@@ -76,8 +76,10 @@ git branch -d branch_name
 
 <!-- to merge  -->
 1. by terminal 
-2. by PR 
+2. by PR (pull req : let tell other abt changes u have done )
 
 1. git diff branch_name
 2. git merge branch_name
 
+if changes via pr in github , now to show it in local repo,
+git pull 
