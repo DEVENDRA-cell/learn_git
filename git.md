@@ -70,7 +70,7 @@ git checkout branch_name
 
 git branch -d branch_name
 (to delete first swtich to other branch)
-<!-- new content -->
+<!-- new content --> .. to merge
 
 
 <!-- to merge  -->
