@@ -23,5 +23,6 @@ git commit -m " message "
 but it ll not be reflected in github, for that we have to push it.
 
 git push origin main
+(origin main is default path for github repo)
 
 
