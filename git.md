@@ -82,3 +82,29 @@ git branch -d branch_name
 
 if changes via pr in github , now to show it in local repo,
 git pull 
+
+
+
+<!-- undoing changes -->
+
+if added but not commited.
+
+
+git reset , git reset file_name
+(it ll be removed from commit list)
+
+
+for commited changes.
+
+git reset head~1   (for last commit reset)
+
+check all commits via git log
+
+take hash of commit.
+git reset hash_val  ( will remove from git)
+
+to get back to code
+git reset --hard hash_val  ( will remove from vs vs code)
+
+fork means rough copy of repo.
+
