@@ -72,3 +72,12 @@ git branch -d branch_name
 (to delete first swtich to other branch)
 
 <!--  just to check new line branch -->
+
+
+<!-- to merge  -->
+1. by terminal 
+2. by PR 
+
+1. git diff branch_name
+2. git merge branch_name
+
